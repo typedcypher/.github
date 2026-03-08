@@ -3,11 +3,11 @@
 ╚══██╔══╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗██╔════╝╚██╗ ██╔╝██╔══██╗██║  ██║██╔════╝██╔══██╗
    ██║    ╚████╔╝ ██████╔╝█████╗  ██║  ██║██║      ╚████╔╝ ██████╔╝███████║█████╗  ██████╔╝
    ██║     ╚██╔╝  ██╔═══╝ ██╔══╝  ██║  ██║██║       ╚██╔╝  ██╔═══╝ ██╔══██║██╔══╝  ██╔══██╗
-   ██║      ██║   ██║     ███████╗██████╔╝╚██████╗    ██║   ██║     ██║  ██║███████╗██║  ██║
-   ╚═╝      ╚═╝   ╚═╝     ╚══════╝╚═════╝  ╚═════╝    ╚═╝   ╚═╝     ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+   ██║      ██║   ██║     ███████╗██████╔╝╚██████╗   ██║   ██║     ██║  ██║███████╗██║  ██║
+   ╚═╝      ╚═╝   ╚═╝     ╚══════╝╚═════╝  ╚═════╝   ╚═╝   ╚═╝     ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
 ```
 
-### Privacy-first tools for a decentralized future.
+### Privacy-first tools for a decentralized future
 
 ---
 
@@ -39,11 +39,11 @@ We build open-source software at the intersection of **cryptography**, **privacy
 
 ```
   ╔══════════════════╗   ╔══════════════════╗   ╔══════════════════╗
-  ║   NOSTR          ║   ║   BITCOIN         ║   ║   PRIVACY        ║
-  ║   ────────────   ║   ║   ────────────    ║   ║   ────────────   ║
-  ║   Vanity keys    ║   ║   Price data      ║   ║   Email aliases  ║
-  ║   Identity       ║   ║   Analytics       ║   ║   Encryption     ║
-  ║   Auth layers    ║   ║   Open datasets   ║   ║   Anonymity      ║
+  ║   NOSTR          ║   ║   BITCOIN        ║   ║   PRIVACY        ║
+  ║   ────────────   ║   ║   ────────────   ║   ║   ────────────   ║
+  ║   Vanity keys    ║   ║   Price data     ║   ║   Email aliases  ║
+  ║   Identity       ║   ║   Analytics      ║   ║   Encryption     ║
+  ║   Auth layers    ║   ║   Open datasets  ║   ║   Anonymity      ║
   ╚══════════════════╝   ╚══════════════════╝   ╚══════════════════╝
 ```
 
@@ -53,6 +53,7 @@ We build open-source software at the intersection of **cryptography**, **privacy
 
 [![Website](https://img.shields.io/badge/typedcypher.com-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://typedcypher.com)
 [![X](https://img.shields.io/badge/@typedcypher-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/typedcypher)
+[![Nostr](https://img.shields.io/badge/Nostr-000?style=for-the-badge&logo=nostr&logoColor=white)](https://njump.me/typedcypher.com)
 
 ---
 
